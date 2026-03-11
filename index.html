@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoring and Logging in Deployed Chatbots</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Bot<span class="neon-text">Monitor</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#introduction">Intro</a></li>
+            <li><a href="#importance">Importance</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#tools">Tools</a></li>
+        </ul>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content reveal">
+            <h1>Monitoring and Logging in <br><span class="neon-text gradient-text">Deployed Chatbots</span></h1>
+            <p>Ensure your AI conversational agents perform at their peak. Track performance, analyze user behavior, and detect anomalies in real-time with next-generation monitoring.</p>
+            <a href="#tools" class="cta-button">Explore Monitoring Tools</a>
+        </div>
+        <div class="hero-image reveal">
+            <div class="ai-bot-illustration">
+                <div class="bot-core"></div>
+                <div class="bot-ring ring-1"></div>
+                <div class="bot-ring ring-2"></div>
+                <div class="bot-ring ring-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Introduction -->
+    <section id="introduction" class="container reveal">
+        <h2 class="section-title">What is Chatbot Monitoring?</h2>
+        <div class="intro-content glass-card hover-glow">
+            <p>Deployed chatbots operate in unpredictable real-world environments. While they are built with complex machine learning models and predefined flows, user interactions can often uncover unexpected scenarios. Monitoring and logging form the backbone of a successful AI strategy, providing visibility into the "black box" of conversational AI.</p>
+            <br>
+            <p>Without robust logging and monitoring, it is impossible to know if your chatbot is truly helping users or causing frustration. By actively tracking conversations, latency, and system health, organizations can continuously train and improve their AI models.</p>
+        </div>
+    </section>
+
+    <!-- 3. Why Monitoring is Important -->
+    <section id="importance" class="container">
+        <h2 class="section-title reveal">Why Monitoring Matters</h2>
+        <div class="card-grid">
+            <div class="glass-card flex-card reveal delay-1">
+                <div class="icon-wrapper"><i class="fa-solid fa-gauge-high"></i></div>
+                <h3>Performance Tracking</h3>
+                <p>Measure response times, throughput, and system resource utilization to ensure snappy replies.</p>
+            </div>
+            <div class="glass-card flex-card reveal delay-2">
+                <div class="icon-wrapper"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <h3>Error Detection</h3>
+                <p>Automatically catch intent failures, API timeouts, and fallback loops before users complain.</p>
+            </div>
+            <div class="glass-card flex-card reveal delay-3">
+                <div class="icon-wrapper"><i class="fa-solid fa-users-viewfinder"></i></div>
+                <h3>User Behavior Analysis</h3>
+                <p>Analyze conversation paths, drop-off rates, and user sentiment to optimize the conversational flow.</p>
+            </div>
+            <div class="glass-card flex-card reveal delay-4">
+                <div class="icon-wrapper"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>System Reliability</h3>
+                <p>Maintain high availability and ensure compliance with security protocols and uptime guarantees.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Logging System -->
+    <section id="logging" class="container align-center">
+        <h2 class="section-title reveal">The Anatomy of Chatbot Logs</h2>
+        <div class="timeline">
+            <div class="timeline-item right reveal">
+                <div class="timeline-content glass-card">
+                    <h3><i class="fa-solid fa-comment-dots text-neon"></i> User Queries</h3>
+                    <p>Capturing raw inputs, detected intents, extracted entities, and language metrics.</p>
+                </div>
+            </div>
+            <div class="timeline-item left reveal">
+                <div class="timeline-content glass-card">
+                    <h3><i class="fa-solid fa-robot text-purple"></i> Bot Responses</h3>
+                    <p>Tracking the generated replies, confidence scores, and action triggers executed by the bot.</p>
+                </div>
+            </div>
+            <div class="timeline-item right reveal">
+                <div class="timeline-content glass-card">
+                    <h3><i class="fa-solid fa-bug text-neon"></i> Error Logs</h3>
+                    <p>Recording stack traces, NLP engine failures, unresolved intents, and fallback trigger rates.</p>
+                </div>
+            </div>
+            <div class="timeline-item left reveal">
+                <div class="timeline-content glass-card">
+                    <h3><i class="fa-solid fa-network-wired text-purple"></i> API Requests</h3>
+                    <p>Logging external API calls, database queries, payload sizes, and connection latencies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Real-time Monitoring Dashboard Mockup -->
+    <section id="dashboard" class="container">
+        <h2 class="section-title reveal">Real-time Telemetry Mockup</h2>
+        <div class="dashboard-mockup glass-card reveal">
+            <div class="dashboard-header">
+                <h3><i class="fa-solid fa-chart-line"></i> Live Bot Traffic Overview</h3>
+                <div class="status-indicator"><span class="pulse"></span> System Healthy</div>
+            </div>
+            <div class="dashboard-stats">
+                <div class="stat-box">
+                    <span>Active Users</span>
+                    <strong class="neon-text" id="stat-users">1,245</strong>
+                </div>
+                <div class="stat-box">
+                    <span>Avg Response Time</span>
+                    <strong class="text-purple" id="stat-latency">340ms</strong>
+                </div>
+                <div class="stat-box">
+                    <span>Error Rate</span>
+                    <strong class="text-error" id="stat-error">0.8%</strong>
+                </div>
+            </div>
+            <div class="dashboard-charts">
+                <div class="chart-container">
+                    <canvas id="responseChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <canvas id="intentChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Tools Used -->
+    <section id="tools" class="container">
+        <h2 class="section-title reveal">Industry Standard Tools</h2>
+        <div class="card-grid">
+            <div class="glass-card tool-card reveal delay-1">
+                <i class="fa-solid fa-fire text-neon tool-icon"></i>
+                <h3>Prometheus</h3>
+                <p>Powerful time-series database and alerting system for high-dimensional data collection.</p>
+            </div>
+            <div class="glass-card tool-card reveal delay-2">
+                <i class="fa-solid fa-chart-pie text-purple tool-icon"></i>
+                <h3>Grafana</h3>
+                <p>Multi-platform open-source analytics and interactive visualization web application.</p>
+            </div>
+            <div class="glass-card tool-card reveal delay-3">
+                <i class="fa-solid fa-database text-neon tool-icon"></i>
+                <h3>ELK Stack</h3>
+                <p>Elasticsearch, Logstash, and Kibana for centralized logging and full-text search.</p>
+            </div>
+            <div class="glass-card tool-card reveal delay-4">
+                <i class="fa-brands fa-aws text-purple tool-icon"></i>
+                <h3>Cloud Monitors</h3>
+                <p>AWS CloudWatch, Google Cloud Operations, and Azure Monitor for native cloud oversight.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Benefits -->
+    <section id="benefits" class="container">
+        <h2 class="section-title reveal">Core Benefits</h2>
+        <div class="benefits-wrapper">
+            <div class="benefit-item glass-card glass-hover reveal">
+                <div class="benefit-icon"><i class="fa-solid fa-bullseye"></i></div>
+                <div>
+                    <h3>Improved Accuracy</h3>
+                    <p>Continuous learning loop based on actual user queries and failed intent detection.</p>
+                </div>
+            </div>
+            <div class="benefit-item glass-card glass-hover reveal">
+                <div class="benefit-icon"><i class="fa-solid fa-face-smile"></i></div>
+                <div>
+                    <h3>Better User Experience</h3>
+                    <p>Higher satisfaction rates by ensuring quick, relevant, and helpful responses.</p>
+                </div>
+            </div>
+            <div class="benefit-item glass-card glass-hover reveal">
+                <div class="benefit-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                <div>
+                    <h3>Faster Issue Detection</h3>
+                    <p>Immediate alerts on service degradation before users resort to support tickets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer>
+        <div class="footer-content reveal">
+            <div class="footer-brand">
+                <h3>Bot<span class="neon-text">Monitor</span></h3>
+                <p>Shaping the future of conversational AI telemetry.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div class="footer-contact">
+                <p>Contact: <a href="mailto:hello@botmonitor.ai" class="text-neon">hello@botmonitor.ai</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom reveal">
+            <p>&copy; 2026 BotMonitor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
